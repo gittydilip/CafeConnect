@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Cafes | CafeConnect</title>
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- Header and Navigation Bar -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand logo" href="index.html">CafeConnect ☕</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                    <ul class="navbar-nav align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="explore.html">Explore Cafes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="menu.html">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="booking.html">Book a Table</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Explore Cafes in Lucknow</h1>
+            <p class="mb-0">Search by cafe name or filter by locality across Lucknow.</p>
+        </div>
+    </section>
+
+    <!-- Search and Locality Filters -->
+    <section class="pb-0">
+        <div class="container">
+            <div class="filter-panel">
+                <div class="row g-3 align-items-center">
+                    <div class="col-md-6">
+                        <input type="text" id="cafe-search" class="form-control"
+                               placeholder="Search by cafe name or locality...">
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="d-flex flex-wrap gap-2 justify-content-md-end">
+                            <button type="button" class="filter-btn active" data-locality="All">All</button>
+                            <button type="button" class="filter-btn" data-locality="Gomti Nagar">Gomti Nagar</button>
+                            <button type="button" class="filter-btn" data-locality="Hazratganj">Hazratganj</button>
+                            <button type="button" class="filter-btn" data-locality="Indira Nagar">Indira Nagar</button>
+                            <button type="button" class="filter-btn" data-locality="Aliganj">Aliganj</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-3">
+                    <p class="mb-0 small text-muted" id="cafe-count">Showing 14 of 14 cafes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cafe Cards Grid (Plain HTML) -->
+    <section>
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- 1. The Coffee House -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="The Coffee House" data-locality="Hazratganj">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe1.jpg" class="card-img-top" alt="The Coffee House">
+                        <div class="card-body d-flex flex-column">
+                            <h3>The Coffee House</h3>
+                            <p class="locality">📍 Sample Listing · Hazratganj, Lucknow</p>
+                            <p class="rating">★ 4.5 / 5 (Sample)</p>
+                            <p class="price">₹300 for two (Sample) · Italian &amp; Coffee</p>
+                            <p>A cosy place for coffee and conversations (original CafeConnect sample listing).</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=The+Coffee+House+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=1" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Brew & Bloom -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Brew & Bloom" data-locality="Gomti Nagar">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe2.jpg" class="card-img-top" alt="Brew and Bloom">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Brew &amp; Bloom</h3>
+                            <p class="locality">📍 Sample Listing · Gomti Nagar, Lucknow</p>
+                            <p class="rating">★ 4.7 / 5 (Sample)</p>
+                            <p class="price">₹450 for two (Sample) · Continental &amp; Cafe</p>
+                            <p>Enjoy delicious food in a beautiful ambience (original CafeConnect sample listing).</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Brew+and+Bloom+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=2" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. The Urban Cafe -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="The Urban Cafe" data-locality="Indira Nagar">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe3.jpg" class="card-img-top" alt="The Urban Cafe">
+                        <div class="card-body d-flex flex-column">
+                            <h3>The Urban Cafe</h3>
+                            <p class="locality">📍 Sample Listing · Indira Nagar, Lucknow</p>
+                            <p class="rating">★ 4.3 / 5 (Sample)</p>
+                            <p class="price">₹250 for two (Sample) · Fast Food &amp; Snacks</p>
+                            <p>Your favourite spot for snacks and chill time (original CafeConnect sample listing).</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=The+Urban+Cafe+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=3" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Roastery Coffee House -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Roastery Coffee House" data-locality="Hazratganj">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe4.jpg" class="card-img-top" alt="Roastery Coffee House">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Roastery Coffee House</h3>
+                            <p class="locality">📍 Jahangirabad Palace, Hazratganj, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Specialty Coffee &amp; Continental</p>
+                            <p>Popular for Indian specialty coffee brews and cafe meals inside a heritage palace.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Roastery+Coffee+House+Hazratganj+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=4" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. The Cherry Tree Cafe -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="The Cherry Tree Cafe" data-locality="Hazratganj">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe5.jpg" class="card-img-top" alt="The Cherry Tree Cafe">
+                        <div class="card-body d-flex flex-column">
+                            <h3>The Cherry Tree Cafe</h3>
+                            <p class="locality">📍 Habibullah Estate, Hazratganj, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Bakery &amp; Cafe</p>
+                            <p>A warm garden-style cafe well known for freshly baked cakes, pastries, and coffee.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=The+Cherry+Tree+Cafe+Hazratganj+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=5" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Nothing Before Coffee -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Nothing Before Coffee" data-locality="Indira Nagar">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe6.jpg" class="card-img-top" alt="Nothing Before Coffee">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Nothing Before Coffee</h3>
+                            <p class="locality">📍 Sector 5, Aravali Marg, Indira Nagar, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Specialty Coffee &amp; Shakes</p>
+                            <p>Student-friendly coffee hangout known for shakes, iced lattes, and quick cafe snacks.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Nothing+Before+Coffee+Indira+Nagar+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=6" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. The Hazelnut Factory -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="The Hazelnut Factory" data-locality="Aliganj">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe9.jpg" class="card-img-top" alt="The Hazelnut Factory">
+                        <div class="card-body d-flex flex-column">
+                            <h3>The Hazelnut Factory</h3>
+                            <p class="locality">📍 Nirala Nagar / Aliganj Main Road, Aliganj, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Artisanal Bakery &amp; Cafe</p>
+                            <p>Famous Lucknow bakery and cafe known for pastries, sweets, continental snacks, and coffee.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=The+Hazelnut+Factory+Aliganj+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=7" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Starbucks Coffee -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Starbucks Coffee" data-locality="Hazratganj">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe17.jpg" class="card-img-top" alt="Starbucks Coffee">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Starbucks Coffee</h3>
+                            <p class="locality">📍 Sapru Marg, Hazratganj, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Coffeehouse &amp; Beverages</p>
+                            <p>Popular coffeehouse on Sapru Marg serving espresso drinks, Frappuccinos, and bakery snacks.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Starbucks+Coffee+Hazratganj+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=8" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. Third Wave Coffee -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Third Wave Coffee" data-locality="Gomti Nagar">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe12.jpg" class="card-img-top" alt="Third Wave Coffee">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Third Wave Coffee</h3>
+                            <p class="locality">📍 Experio Mall, Vibhuti Khand, Gomti Nagar, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Specialty Coffee &amp; Bakery</p>
+                            <p>Specialty coffee roastery and cafe ideal for studying or catching up with friends.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Third+Wave+Coffee+Gomti+Nagar+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=9" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. Royal Cafe -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Royal Cafe" data-locality="Hazratganj">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe13.jpg" class="card-img-top" alt="Royal Cafe">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Royal Cafe</h3>
+                            <p class="locality">📍 Shahnajaf Road, Hazratganj, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · North Indian, Chaat &amp; Multi-Cuisine</p>
+                            <p>Iconic Lucknow restaurant famous for its signature Basket Chaat and North Indian dishes.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Royal+Cafe+Hazratganj+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=10" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. Sidewalk Cafe -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Sidewalk Cafe" data-locality="Gomti Nagar">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe8.jpg" class="card-img-top" alt="Sidewalk Cafe">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Sidewalk Cafe</h3>
+                            <p class="locality">📍 Vivek Khand, Gomti Nagar, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Bakehouse &amp; Cafe</p>
+                            <p>A cosy bakehouse and cafe in Gomti Nagar offering fresh pastries, breads, and coffee.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Sidewalk+Cafe+Gomti+Nagar+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=11" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12. Cafe Hons -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Cafe Hons" data-locality="Gomti Nagar">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe10.jpg" class="card-img-top" alt="Cafe Hons">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Cafe Hons</h3>
+                            <p class="locality">📍 Vibhuti Khand, Gomti Nagar, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Cafe &amp; Sugar-Free Bakes</p>
+                            <p>Known as House of No Sugar, offering wholesome cafe meals, coffees, and healthier desserts.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Hons+Gomti+Nagar+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=12" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 13. Cafe Repertwahr -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="Cafe Repertwahr" data-locality="Indira Nagar">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe16.jpg" class="card-img-top" alt="Cafe Repertwahr">
+                        <div class="card-body d-flex flex-column">
+                            <h3>Cafe Repertwahr</h3>
+                            <p class="locality">📍 Faizabad Road, Indira Nagar, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Artistic Cafe &amp; Continental</p>
+                            <p>A cozy cafe in Indira Nagar with indoor and rooftop seating, books, and Italian bites.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Cafe+Repertwahr+Indira+Nagar+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=13" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 14. One Zero Cafe -->
+                <div class="col-md-6 col-lg-4 cafe-item" data-name="One Zero Cafe" data-locality="Aliganj">
+                    <div class="cafe-card card h-100">
+                        <img src="/images/cafe7.jpg" class="card-img-top" alt="One Zero Cafe">
+                        <div class="card-body d-flex flex-column">
+                            <h3>One Zero Cafe</h3>
+                            <p class="locality">📍 Sector A, Aliganj, Lucknow</p>
+                            <p class="rating">Not verified (demo listing)</p>
+                            <p class="price">Information not available (demo) · Neighborhood Cafe &amp; Fast Food</p>
+                            <p>A quiet neighborhood cafe in Aliganj popular with students for cold coffee, pasta, and snacks.</p>
+                            <div class="mt-auto d-flex flex-wrap gap-2 pt-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=One+Zero+Cafe+Aliganj+Lucknow"
+                                   target="_blank" rel="noopener noreferrer" class="btn-maps">View on Google Maps</a>
+                                <a href="cafe-details.html?id=14" class="button">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Empty Search State -->
+            <div id="no-results" class="text-center py-5 d-none">
+                <h3>No cafes found</h3>
+                <p class="text-muted">Try searching with another name or select "All" to see every cafe.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3>CafeConnect ☕</h3>
+            <p>Discover. Compare. Book. Order. Enjoy.</p>
+            <p>Your favourite cafes, all in one place.</p>
+
+            <div class="my-3">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore Cafes</a>
+                <a href="menu.html">Menu</a>
+                <a href="booking.html">Book a Table</a>
+            </div>
+
+            <p class="mb-0">© 2026 CafeConnect. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Plain JavaScript -->
+    <script type="module" src="/script.js"></script>
+</body>
+</html>
